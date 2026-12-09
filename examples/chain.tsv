@@ -1,0 +1,11 @@
+S	base	-
+F	docs/intro.txt	aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa	120	ready
+F	docs/old.txt	bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb	180	ready
+S	side	base
+F	cache/shot.jpg	cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc	500	ready
+S	target	base
+D	docs/old.txt
+F	copy/intro.txt	aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa	120	missing
+F	media/shot.jpg	cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc	500	missing
+S	complete	target
+F	media/shot.jpg	cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc	500	ready
